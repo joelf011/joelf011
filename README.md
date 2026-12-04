@@ -1,18 +1,8 @@
 # Olá, eu sou o Joel Fernandes 👋
 
-**Desenvolvedor de software em Portugal**, interessado em criar aplicações web, móveis e soluções úteis para problemas reais.
+**Desenvolvedor de software em Portugal**, tenho interesse em criar aplicações web, móveis e soluções úteis para problemas reais.
 
-🌐 [Portfólio](https://joelfernandes.vercel.app/) · [GitHub](https://github.com/joelf011)
-
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Portfolio](https://github.com/joelf011/Portfolio) | Meu portfólio pessoal e apresentação profissional | TypeScript |
-| [DentalLab](https://github.com/joelf011/DentalLab) | Aplicação associada à gestão de serviços laboratoriais dentários | TypeScript |
-| [DetalheCruzado](https://github.com/joelf011/DetalheCruzado) | Website institucional da Detalhe Cruzado — bordados | JavaScript |
-| [SmartGreenHouse](https://github.com/joelf011/SmartGreenHouse) | Projeto de automação e monitorização de uma estufa inteligente | C++ |
-| [crypto-analyser](https://github.com/joelf011/crypto-analyser) | Análise e exploração de dados de criptomoedas | Python |
+🌐 [Portfólio](https://joelfernandes.vercel.app/) 
 
 ## 🛠️ Tecnologias
 
